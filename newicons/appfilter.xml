@@ -70830,4 +70830,19 @@
 	<!-- ﾆｺﾆｺ動画 -->
 	<item component="ComponentInfo{jp.nicovideo.android/jp.nicovideo.android.StartupActivity}" drawable="niconico"/>
 
+  	<item component="ComponentInfo{com.cbs.prod/com.cbs.MainActivity}" drawable="cbs" />
+  	<item component="ComponentInfo{to.chip.app/getchip.uk.chipx.OG}" drawable="chip" />
+  	<item component="ComponentInfo{com.apextiming.fahrwerk/com.apextiming.fahrwerk.MainActivity}" drawable="fahr_werk" />
+  	<item component="ComponentInfo{com.renishaw.greenpower/com.renishaw.greenpower.MainActivity}" drawable="greenpower_racer" />
+  	<item component="ComponentInfo{com.newstargames.newstargp/com.unity3d.player.UnityPlayerActivity}" drawable="nsgp" />
+  	<item component="ComponentInfo{com.hg4.oopalgorithm.oopalgorithm2/com.hg4.oopalgorithm.oopalgorithm.MainActivity}" drawable="oopalgorithm2" />
+  	<item component="ComponentInfo{com.zachvlat.footballscores/com.zachvlat.footballscores.MainActivity}" drawable="scorito" />
+  	<item component="ComponentInfo{com.mylaps.speedhive/com.mylaps.speedhive.activities.MainActivity}" drawable="speedhive" />
+  	<item component="ComponentInfo{com.teamsport.scotkartcambuslang/com.teamsport.scotkartcambuslang.MainActivity}" drawable="teamsport_karting_uk" />
+  	<item component="ComponentInfo{com.theaa.android.theaa/com.theaa.aa_replatform.MainActivity}" drawable="the_aa" />
+  	<item component="ComponentInfo{com.jvelimited.vehiclesmart/crc64d420c6e2cb69fcc9.MainActivity}" drawable="vehicle_smart" />
+  	<item component="ComponentInfo{com.eveningoutpost.dexdrip/com.eveningoutpost.dexdrip.Home}" drawable="xdrip" />
+
+
+
 </resources>
